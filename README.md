@@ -18,6 +18,31 @@ Built with a [Slint](https://slint.dev) UI and [rodio](https://github.com/RustAu
 dark and light mode. Runs on Windows and Linux (x86-64; X11 and Wayland) from the same code, as a
 native binary on both. macOS is planned.
 
+![trax home screen in dark mode](assets/screenshots/home-dark.png)
+
+## Screenshots
+
+<sub>Shown with a demo library: the artists, songs and artwork are made up.</sub>
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/library.png" alt="Library with source filters"><br><sub><b>Library</b>: local, Nextcloud, YouTube and SoundCloud tracks in one list, filterable by source</sub></td>
+    <td width="50%"><img src="assets/screenshots/playlist.png" alt="Playlist with drag handles"><br><sub><b>Playlists</b>: drag to reorder, share as a code, import from Spotify / YouTube</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/artist.png" alt="Artist profile with image, genres and bio"><br><sub><b>Artist profiles</b>: image, genres and bio (from Spotify and Wikipedia, or set by hand)</sub></td>
+    <td><img src="assets/screenshots/home-light.png" alt="Home screen in light mode with a teal accent"><br><sub><b>Light mode</b>: any accent colour, with the palette generated from it</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/equalizer.png" alt="10-band equalizer with the Rock preset"><br><sub><b>10-band equalizer</b> with presets and automatic headroom</sub></td>
+    <td><img src="assets/screenshots/effects.png" alt="Sound effects panel"><br><sub><b>Sound effects</b>: reverb, echo, 8D, sidechain pump, karaoke and presets</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/fullscreen.png" alt="Fullscreen now-playing view with artist artwork"><br><sub><b>Fullscreen view</b> with the artist artwork in the background</sub></td>
+    <td><img src="assets/screenshots/settings.png" alt="Appearance settings"><br><sub><b>Settings</b>: mode, accent colour, corners, list density, interface size and font</sub></td>
+  </tr>
+</table>
+
 ## Quick Start
 
 Every [release](https://github.com/NUCL3ARN30N/trax/releases) has four downloads:
